@@ -8,6 +8,11 @@ spring:
     username: root
     password: '@zsy9468'
 mybatis:
+  #指定Mapper映射文件的位置,让XML中定义的SQL被加载
+  mapper-locations: classpath:mapper/*.xml
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
     map-underscore-to-camel-case: true
+pagehelper:
+  reasonable: true
+  helper-dialect: mysql
