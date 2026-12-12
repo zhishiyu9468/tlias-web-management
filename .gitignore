@@ -1,8 +1,19 @@
 HELP.md
+
+### Build output ###
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+build/
+out/
+*.class
+*.jar
+
+### Logs (runtime output, never commit) ###
+logs/
+*.log
+*.pid
+
+### Spring Boot / Maven ###
+.flattened-pom.xml
 
 ### STS ###
 .apt_generated
@@ -14,7 +25,7 @@ target/
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -25,9 +36,17 @@ target/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
 ### VS Code ###
 .vscode/
+
+### OS junk ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Third-party / local downloads ###
+# 课程配套的 nginx + 前端静态资源包，属于第三方下载物，不入库
+/frontend/

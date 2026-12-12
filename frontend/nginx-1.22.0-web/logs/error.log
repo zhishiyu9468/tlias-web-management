@@ -1,2 +1,0 @@
-2026/12/11 19:14:12 [emerg] 1792#10376: CreateDirectory() "C:\Users\zhish\Documents\Codes\tlias-web-management\frontend\nginx-1.22.0-web/temp/client_body_temp" failed (3: The system cannot find the path specified)
-2026/12/11 20:36:41 [emerg] 3016#1204: CreateDirectory() "C:\Users\zhish\Documents\Codes\tlias-web-management\frontend\nginx-1.22.0-web/temp/client_body_temp" failed (3: The system cannot find the path specified)
