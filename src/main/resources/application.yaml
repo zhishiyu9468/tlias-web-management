@@ -28,5 +28,5 @@ logging:
 aliyun:
   oss:
     endpoint: https://oss-cn-beijing.aliyuncs.com
-    bucketName: java-ai
+    bucketName: zsy-9468-tlias
     region: cn-beijing

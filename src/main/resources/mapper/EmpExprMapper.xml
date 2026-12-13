@@ -11,4 +11,10 @@
         </foreach>
     </insert>
 
+    <delete id="deleteByEmpIds">
+        delete from emp_expr expr where expr.emp_id in
+            <foreach collection="empIds" open="(" close=")" item="empId" separator=",">
+                #{empId}
+            </foreach>
+    </delete>
 </mapper>

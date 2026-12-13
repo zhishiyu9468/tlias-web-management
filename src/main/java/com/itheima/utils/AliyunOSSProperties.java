@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 
 @Data
 @Component
-@ConfigurationProperties(prefix = "aliyun.oss")
+@ConfigurationProperties(prefix="aliyun.oss")
 public class AliyunOSSProperties {
     private String endpoint;
     private String bucketName;
